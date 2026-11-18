@@ -7,8 +7,8 @@
 <p align="center"><strong>Intelligence Behind Creation</strong></p>
 
 <p align="center">
-  Your YouTube channel. One creative workspace.<br>
-  Plan the video, prepare its package, review the result, and approve the upload—in one conversation.
+  Your YouTube channel, one creative workspace.<br>
+  Plan videos, prepare their packaging, review analytics, and approve uploads in one conversation.
 </p>
 
 <p align="center">
@@ -18,6 +18,23 @@
   <a href="#a-character-with-personality">Meet Clira</a> ·
   <a href="#documentation">Documentation</a>
 </p>
+
+<p align="center">
+  <img src="docs/media/pomade-motion.svg" width="960" alt="Decorative Clira title cover with a restrained gold cursor and line animation">
+</p>
+
+<p align="center"><a href="docs/media/pomade-static.svg">Static cover</a> · <a href="docs/media/web/terminal-workspace.png">Static workspace screenshot</a></p>
+
+[![Latest prerelease](https://img.shields.io/badge/prerelease-v1.0.0--rc.1-c4a466?style=flat-square)](https://github.com/Gurtejhundal/Clira/releases/tag/v1.0.0-rc.1)
+![Python requirement](https://img.shields.io/badge/python-3.12%2B-c4a466?style=flat-square)
+
+## See the current workspace
+
+<p align="center">
+  <img src="docs/media/character/clira-workspace.gif" width="960" alt="Continuous recording of the current Clira web app: the faithful character reacts to pointer interactions, followed by a chat response from the offline demo backend">
+</p>
+
+*Actual browser recording with synthetic demo data. [Open the current screenshot](docs/media/web/terminal-workspace.png).*
 
 **Clira is a local AI workspace for YouTube creators.** It brings channel research, ideas, script
 briefs, titles, descriptions, publishing preparation, analytics and approved account actions into
@@ -33,14 +50,6 @@ You can select and copy replies normally.
 **Latest prerelease: [1.0.0rc1](https://github.com/Gurtejhundal/Clira/releases/tag/v1.0.0-rc.1).**
 Download the source ZIP, wheel or source distribution, with checksums and clean-install verification.
 This is a release candidate; stable v1.0.0 has not been published.
-
-## See the current workspace
-
-<p align="center">
-  <img src="docs/media/character/clira-workspace.gif" width="960" alt="Continuous recording of the current Clira web app: the faithful character reacts to pointer interactions, followed by a chat response from the offline demo backend">
-</p>
-
-*Actual browser recording with synthetic demo data. [Open the current screenshot](docs/media/web/terminal-workspace.png).*
 
 ## Give Clira a video
 

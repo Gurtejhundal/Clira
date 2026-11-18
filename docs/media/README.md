@@ -2,6 +2,12 @@
 
 ## Current character and website
 
+The Motion README reuses the workspace and character recordings below; it does not claim a new capture.
+`pomade-motion.svg` is a decorative title cover made with PoMade's shared banner renderer and Clira's
+charcoal/gold palette. Its cursor and line animation stop after a short sequence and respect reduced
+motion. `pomade-static.svg` is the static equivalent. Neither cover is a product screenshot or release
+verification. The README links static alternatives beside both the cover and workspace recording.
+
 - [`character/clira-character.gif`](character/clira-character.gif): the faithful character reacting
   to real browser hover, click, double-click and circular-pointer inputs. Thinking/attachment/error
   examples use local presentation events. This is not an account operation.

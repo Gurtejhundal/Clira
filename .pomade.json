@@ -1,8 +1,8 @@
 {
-  "preset": "signature",
+  "preset": "animated",
   "name": "Clira",
   "tagline": "Intelligence Behind Creation",
-  "description": "Your YouTube channel, one creative workspace. Plan videos, prepare titles and descriptions, review analytics, and approve uploads in one conversation.",
+  "description": "Your YouTube channel, one creative workspace. Plan videos, prepare their packaging, review analytics, and approve uploads in one conversation.",
   "topics": [
     "youtube",
     "ai-agent",
@@ -12,5 +12,9 @@
     "python",
     "fastapi",
     "video-workflow"
-  ]
+  ],
+  "logo": "clira/web/assets/clira-logo-black.png",
+  "screenshot": "docs/media/web/terminal-workspace.png",
+  "demo": "docs/media/character/clira-workspace.gif",
+  "demoPoster": "docs/media/web/terminal-workspace.png"
 }

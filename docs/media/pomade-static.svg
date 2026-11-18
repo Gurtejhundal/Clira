@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Clira</title><desc id="desc">Intelligence Behind Creation</desc>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.cursor{}.track{}@keyframes blink{to{opacity:0}}@keyframes scan{0%{width:0}80%,100%{width:1080px}}@media(prefers-reduced-motion:reduce){.cursor,.track{animation:none}}</style>
+<rect width="1200" height="400" rx="12" fill="#080808"/><rect x="1" y="1" width="1198" height="398" rx="12" fill="none" stroke="#383b3d"/>
+<circle cx="38" cy="30" r="5" fill="#bd7654"/><circle cx="58" cy="30" r="5" fill="#c4a466"/><circle cx="78" cy="30" r="5" fill="#7c967e"/>
+<text x="60" y="100" fill="#c4a466" font-size="14" letter-spacing="3">README / STATIC</text>
+<text x="60" y="195" fill="#f2eee5" font-size="60" font-weight="700">Clira<tspan class="cursor" fill="#c4a466">_</tspan></text>
+<text x="60" y="250" fill="#b9b8b2" font-size="20">Intelligence Behind Creation</text>
+<rect x="60" y="320" width="1080" height="2" fill="#383b3d"/><rect class="track" x="60" y="320" width="1080" height="2" fill="#c4a466"/>
+<text x="60" y="365" fill="#b9b8b2" font-size="12">LOCAL WORKSPACE / YOUR CHANNEL / YOUR APPROVAL</text>
+</svg>

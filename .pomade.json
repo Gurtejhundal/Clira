@@ -1,0 +1,16 @@
+{
+  "preset": "signature",
+  "name": "Clira",
+  "tagline": "Intelligence Behind Creation",
+  "description": "Your YouTube channel, one creative workspace. Plan videos, prepare titles and descriptions, review analytics, and approve uploads in one conversation.",
+  "topics": [
+    "youtube",
+    "ai-agent",
+    "creator-tools",
+    "analytics",
+    "local-first",
+    "python",
+    "fastapi",
+    "video-workflow"
+  ]
+}

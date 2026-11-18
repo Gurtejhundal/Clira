@@ -1,0 +1,41 @@
+name: PoMade About and topics
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: clira-presentation
+  cancel-in-progress: false
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check repository metadata credentials
+        env:
+          GH_TOKEN: ${{ secrets.POMADE_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo '::error::Add POMADE_TOKEN to Gurtejhundal/Clira repository Actions secrets with Administration write access to Clira. A secret in PoMade is not shared here.'
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Checkout reviewed PoMade implementation
+        uses: actions/checkout@v4
+        with:
+          repository: Gurtejhundal/Pomade
+          ref: 40f4d3a3374ddf061aecd0634bb013f1f9dfa1a0
+          path: .pomade-tool
+          persist-credentials: false
+      - name: Build metadata tool
+        run: |
+          npm ci --prefix .pomade-tool --ignore-scripts
+          npm run build --prefix .pomade-tool
+      - name: Apply reviewed About and topics
+        env:
+          GH_TOKEN: ${{ secrets.POMADE_TOKEN }}
+        run: node .pomade-tool/dist/cli/bin.js github apply . --approved-remote
